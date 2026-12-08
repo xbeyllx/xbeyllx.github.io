@@ -6,7 +6,7 @@ export default function Contact() {
     <Section id="contact" title="Get in touch">
       <div className="contact">
         <p>
-          I'm always open to new opportunities, collaborations, or just a chat about tech. The best
+          I'm always open to new opportunities. The best
           way to reach me is by email.
         </p>
         <a className="btn btn-primary" href={`mailto:${profile.email}`}>

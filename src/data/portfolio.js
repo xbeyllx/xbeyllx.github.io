@@ -2,61 +2,63 @@
 // Everything on the site (name, bio, projects, skills, links) comes from here.
 
 export const profile = {
-  name: 'Your Name',
-  role: 'Software Developer',
+  name: 'Minh Ngo',
+  role: 'Research & Development Engineer',
   tagline: 'I build clean, fast, and accessible things for the web.',
-  location: 'Your City',
-  email: 'you@example.com',
-  resumeUrl: '', // e.g. '/resume.pdf' (put the file in /public)
+  location: 'Tucson, Arizona 85747',
+  email: 'minnercirc1@gmail.com',
+  resumeUrl: '/resume.pdf',
   about: [
     "I'm a developer who enjoys turning ideas into working software. I like projects that sit at the intersection of good design and solid engineering.",
-    "When I'm not coding, I'm usually learning something new, tinkering with side projects, or exploring the outdoors.",
+    "When I'm not coding, I'm usually hike and rock climb, and tinker with small modding projects. I also do marching band as a color guard member.",
   ],
 };
 
 export const socials = [
-  { label: 'GitHub', url: 'https://github.com/your-username' },
-  { label: 'LinkedIn', url: 'https://www.linkedin.com/in/your-profile' },
-  { label: 'Email', url: 'mailto:you@example.com' },
+  { label: 'GitHub', url: 'https://github.com/xbeyllx' },
+  { label: 'LinkedIn', url: 'https://www.linkedin.com/in/minh-duc-ngo' },
+  { label: 'Email', url: 'mailto:minnercirc1@gmail.com' },
 ];
 
 export const skills = [
-  { group: 'Languages', items: ['JavaScript', 'TypeScript', 'Python', 'HTML', 'CSS'] },
+  { group: 'Languages', items: ['JavaScript', 'Java', 'C++', 'Arduino', 'SQL', 'Python', 'HTML'] },
   { group: 'Frameworks', items: ['React', 'Node.js', 'Express', 'Vite'] },
-  { group: 'Tools', items: ['Git', 'GitHub Actions', 'VS Code', 'Figma'] },
+  { group: 'Tools', items: ['Git', 'GitHub Actions', 'VS Code'] },
+  { group: 'Databases', items: ['Firestore (NoSQL)', 'MongoDB', 'MySQL', 'PostgresQL']},
+  { group: 'Management Skills', items: ['Agile/Scrum', 'Unit Testing', 'Modular Architecture', 'Version Control']},
+  { group: 'API\'s', items: ['REST API Integration', 'FastAPI', 'Flask']}
 ];
 
 // Add, remove or reorder projects here.
 // `image` is optional: put a file in /public/projects/ and use '/projects/name.png'.
 export const projects = [
   {
-    title: 'Project One',
+    title: 'CookFlow',
     description:
-      'A short description of what this project does, the problem it solves, and what you learned building it.',
-    tags: ['React', 'CSS', 'API'],
-    liveUrl: 'https://example.com',
-    repoUrl: 'https://github.com/your-username/project-one',
-    image: '',
+      'A mobile app providing cooking guidance to users, adding automatic cooking timers for convenience, and developing and online database for sharing recipes.',
+    tags: ['TypeScript', 'UI Design (Mobile)'],
+    liveUrl: null,
+    repoUrl: 'https://github.com/xbeyllx/cookflow',
+    image: '/projects/cookFlow.PNG',
     featured: true,
   },
   {
-    title: 'Project Two',
+    title: 'Machine Learning Playground',
     description:
-      'Another project. Mention the interesting technical challenge and how you approached it.',
-    tags: ['Node.js', 'Express', 'MongoDB'],
-    liveUrl: '',
-    repoUrl: 'https://github.com/your-username/project-two',
-    image: '',
+      'A machine learning website that provides an intuitive interface to play around with different learning models.',
+    tags: ['Node.js', 'Vue', 'JavaScript', 'Machine Learning'],
+    liveUrl: 'ml-playground.mngo1.workers.dev',
+    repoUrl: 'https://github.com/xbeyllx/ml-playground',
+    image: '/projects/mlPlayground.jpeg',
     featured: false,
   },
   {
-    title: 'Project Three',
+    title: 'Monsoon Fantasy',
     description:
-      'Something you are working on right now. It is fine to list in-progress work. Just say so!',
-    tags: ['Python', 'Data'],
-    liveUrl: '',
-    repoUrl: '',
-    image: '',
+      'A web app game with 500+ playing users to compete for most accurate forecasts during the south-west monsoon season. ',
+    tags: ['Python', 'JavaScript', 'Vue', 'Firebase', 'Unit Testing'],
+    liveUrl: 'https://monsoonfantasy.arizona.edu/',
+    image: 'projects/monsoonFantasy.jpeg',
     featured: false,
     status: 'In progress',
   },
