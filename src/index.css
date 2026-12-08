@@ -1,14 +1,20 @@
 /* ---------- Theme tokens ---------- */
 :root {
-  --bg: #fafafa;
+  /* Fonts are loaded from Google Fonts in index.html */
+  --font-display: 'Bricolage Grotesque', 'Instrument Sans', system-ui, sans-serif;
+  --font-body: 'Instrument Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, 'Cascadia Code', Menlo, monospace;
+
+  /* Light theme: cardinal red on warm off-white */
+  --bg: #faf7f6;
   --bg-elevated: #ffffff;
-  --text: #18181b;
-  --text-muted: #52525b;
-  --border: #e4e4e7;
-  --accent: #4f46e5;
-  --accent-hover: #4338ca;
-  --accent-soft: #eef2ff;
-  --shadow: 0 1px 3px rgb(0 0 0 / 0.06), 0 8px 24px rgb(0 0 0 / 0.04);
+  --text: #1e1514;
+  --text-muted: #5f514f;
+  --border: #ebe1df;
+  --accent: #b0132e;
+  --accent-hover: #8c0e24;
+  --accent-soft: #fcebed;
+  --shadow: 0 1px 3px rgb(60 10 15 / 0.06), 0 8px 24px rgb(60 10 15 / 0.05);
   --radius: 14px;
   --max-width: 1080px;
   --nav-height: 64px;
@@ -16,14 +22,15 @@
 }
 
 :root[data-theme='dark'] {
-  --bg: #0b0b0f;
-  --bg-elevated: #16161d;
-  --text: #f4f4f5;
-  --text-muted: #a1a1aa;
-  --border: #27272a;
-  --accent: #818cf8;
-  --accent-hover: #a5b4fc;
-  --accent-soft: #1e1b4b;
+  /* Dark theme: coral red on warm near-black */
+  --bg: #120c0c;
+  --bg-elevated: #1c1414;
+  --text: #f7f0ef;
+  --text-muted: #b5a6a4;
+  --border: #342626;
+  --accent: #f4545f;
+  --accent-hover: #ff7d85;
+  --accent-soft: #3b1519;
   --shadow: 0 1px 3px rgb(0 0 0 / 0.4), 0 8px 24px rgb(0 0 0 / 0.3);
   color-scheme: dark;
 }
@@ -42,7 +49,7 @@ html {
 
 body {
   margin: 0;
-  font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  font-family: var(--font-body);
   background: var(--bg);
   color: var(--text);
   line-height: 1.6;
@@ -56,6 +63,15 @@ a {
 }
 a:hover {
   color: var(--accent-hover);
+}
+
+button {
+  font-family: inherit;
+}
+
+h1, h2, h3, h4,
+.brand {
+  font-family: var(--font-display);
 }
 
 h1, h2, h3 {
@@ -249,7 +265,7 @@ img {
 }
 :root[data-theme='dark'] .btn-primary,
 :root[data-theme='dark'] .btn-primary:hover {
-  color: #0b0b0f;
+  color: #120c0c;
 }
 
 .btn-secondary {
@@ -425,7 +441,7 @@ img {
   color: #fff;
 }
 :root[data-theme='dark'] .chip.active {
-  color: #0b0b0f;
+  color: #120c0c;
 }
 
 .project-grid {
@@ -512,7 +528,7 @@ img {
 }
 .tag-list li {
   font-size: 0.8rem;
-  font-family: ui-monospace, 'Cascadia Code', Menlo, monospace;
+  font-family: var(--font-mono);
   padding: 3px 10px;
   border-radius: 6px;
   background: var(--bg);
