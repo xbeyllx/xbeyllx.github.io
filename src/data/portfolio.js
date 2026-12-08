@@ -7,7 +7,7 @@ export const profile = {
   tagline: 'I build clean, fast, and accessible things for the web.',
   location: 'Tucson, Arizona 85747',
   email: 'minnercirc1@gmail.com',
-  resumeUrl: '', // e.g. '/resume.pdf' (put the file in /public)
+  resumeUrl: '/resume.pdf',
   about: [
     "I'm a developer who enjoys turning ideas into working software. I like projects that sit at the intersection of good design and solid engineering.",
     "When I'm not coding, I'm usually hike and rock climb, and tinker with small modding projects. I also do marching band as a color guard member.",
@@ -39,7 +39,7 @@ export const projects = [
     tags: ['TypeScript', 'UI Design (Mobile)'],
     liveUrl: null,
     repoUrl: 'https://github.com/xbeyllx/cookflow',
-    image: '',
+    image: '/projects/cookFlow.PNG',
     featured: true,
   },
   {
@@ -47,9 +47,9 @@ export const projects = [
     description:
       'A machine learning website that provides an intuitive interface to play around with different learning models.',
     tags: ['Node.js', 'Vue', 'JavaScript', 'Machine Learning'],
-    liveUrl: '',
+    liveUrl: 'ml-playground.mngo1.workers.dev',
     repoUrl: 'https://github.com/xbeyllx/ml-playground',
-    image: '',
+    image: '/projects/mlPlayground.jpeg',
     featured: false,
   },
   {
@@ -58,7 +58,7 @@ export const projects = [
       'A web app game with 500+ playing users to compete for most accurate forecasts during the south-west monsoon season. ',
     tags: ['Python', 'JavaScript', 'Vue', 'Firebase', 'Unit Testing'],
     liveUrl: 'https://monsoonfantasy.arizona.edu/',
-    image: 'projects/Screenshot_22-11-2026_15525_monsoonfantasy.arizona.edu.jpeg',
+    image: 'projects/monsoonFantasy.jpeg',
     featured: false,
     status: 'In progress',
   },
