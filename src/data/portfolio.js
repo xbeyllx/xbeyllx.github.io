@@ -12,6 +12,28 @@ export const profile = {
     "I'm a developer who enjoys turning ideas into working software. I like projects that sit at the intersection of good design and solid engineering.",
     "When I'm not coding, I'm usually hike and rock climb, and tinker with small modding projects. I also do marching band as a color guard member.",
   ],
+  photos: [
+    {
+      src: '/profile/hiking1.jpg',
+      alt: 'Me going on a hike',
+    },
+    {
+      src: '/profile/hiking2.JPG',
+      alt: 'Me at a pond',
+    },
+    {
+      src: '/profile/colorguard1.JPG',
+      alt: 'Me performing at a UofA wildcat walk',
+    },
+    {
+      src: '/profile/colorguard2.JPG',
+      alt: 'Me performing at a UofA football game',
+    },
+    {
+      src: '/profile/studentID.JPEG',
+      alt: 'Photo of me',
+    }
+  ],
 };
 
 export const socials = [
